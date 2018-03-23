@@ -1,2 +1,2 @@
-
+![](https://github.com/pierzy/Optopus/blob/master/images/octopod.eps.png)
 The Optopus black-box optimizer...
